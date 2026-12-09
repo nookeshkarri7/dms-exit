@@ -23,7 +23,7 @@ Firms leaving an old document management system are often quoted thousands of do
 
 ## Pricing
 
-Scanning and preview are free. Exporting needs a one-time licence sized to the document store: under 25 GB $299, up to 250 GB $599, unlimited $999. No subscription. IT providers can get offline keys for clients without internet access.
+Scanning and preview are free. Exporting needs a one-time licence sized to the document store: under 25 GB $299, up to 250 GB $599, unlimited $999. No subscription. IT firms serving CPA practices can ask about reseller pricing.
 
 Prefer not to do it yourself? We run the export on your PC over a screen share: [ask for a quote](https://nktools.qranalytica.com/dmsexit/#service).
 
